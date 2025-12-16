@@ -1,0 +1,14 @@
+output.xml
+log.html
+report.html
+*.png
+*.jpg
+__pycache__/
+*.pyc
+venv/
+.env/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+chromedriver.log
