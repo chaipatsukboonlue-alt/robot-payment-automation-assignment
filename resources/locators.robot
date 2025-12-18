@@ -22,20 +22,20 @@ ${LOC_GENERIC_OVERLAY_OR_SPINNER}    //div[contains(@class,'overlay') or contain
 
 # ---------- Upload Process ----------
 ${LOC_PAYMENT_IFRAME}          //iframe[contains(@src,'/bizone/converter')]
-${LOC_UPLOAD_PAYMENT}    //*[@id="layout-wrapper"]/div/div[3]/div[2]/div/div[2]/div[2]/div[2]/label/div
-${LOC_CONFIRM_BTN}    //*[@id="layout-wrapper"]/div/div[3]/div[2]/div/div[3]/button[2]
-${LOC_UPLOAD_FIELD}    //*[@id="layout-wrapper"]/div/div[2]/div[2]/div/div/div[3]/div/div
+${LOC_UPLOAD_PAYMENT}    //p[normalize-space()='Upload file to edit transaction']
+${LOC_CONFIRM_BTN}    //button[normalize-space()='Confirm']
+${LOC_UPLOAD_FIELD}    //p[normalize-space()='Drop file to upload or Browse new']
 ${LOC_UPLOAD_NEXT_BTN}    //*[@id="__next"]/main/footer/button
 
 # ---------- Fill Information Process ----------
-${LOC_TAX_ID}    //*[@id="modal-details"]/div[2]/div[1]/div[2]/label/div/input
-${LOC_DROPDOWN_DEBIT}    //*[@id="modal-details"]/div[2]/div[2]/div[1]/div/label/div[1]
+${LOC_TAX_ID}    //input[@name='tax_id']
+${LOC_DROPDOWN_DEBIT}    //label[.//label[normalize-space()='Debit Account']]//div[contains(@class,'InputBox_input--append__icon')]
 ${LOC_DROPDOWN_PAYMENT}    //*[@id="modal-details"]/div[2]/div[2]/div[2]/div/label/div[1]
 ${LOC_DEBIT_SELECT}            //p[normalize-space(.)='147 1 05003 7']
 ${LOC_PAYMENT_SELECT}          //p[normalize-space(.)='Direct Debit']
 ${CALENDAR_BTN}    //*[@id="modal-details"]/div[2]/div[2]/div[3]/div/label/div[2]
 ${CURRENT_DATE}    //button[@role="gridcell" and @aria-current="date"]
-${LOC_CONFIRM_UPLOAD}    //*[@id="layout-wrapper"]/div/div[3]/div[2]/div/div[3]/button[2]
+${LOC_CONFIRM_UPLOAD}    //button[normalize-space()='Confirm']
 
 # ---------- Generate ----------
 ${SELECT_ALL_TRANSACTIONS}    //input[@id="all"]
@@ -45,6 +45,5 @@ ${GENERATE_BTN}    //button[normalize-space()='Generate file']
 # ---------- Validate ----------
 ${VALIDATE_EFFECTIVE_DATE}    //div[@class='css-1kbit0o e6x6xlc0'][2]//div[@class='css-v0elue e6x6xlc0'][1]//p[@class='text-right css-diggpi ee0iwmm0']
 ${VALIDATE_DIRECT_DEBIT}    //div[@class='css-1kbit0o e6x6xlc0'][1]//div[@class='css-v0elue e6x6xlc0'][1]//p[@class='text-right css-diggpi ee0iwmm0']    
-
 
 
